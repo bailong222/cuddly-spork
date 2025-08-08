@@ -1,0 +1,13 @@
+[package]
+name = "sui-coinflip-vrf"
+version = "0.0.1"
+edition = "2024.beta" # or whatever your CLI supports
+
+[addresses]
+coinflip = "0x0"      # will be replaced on publish
+counter_nft = "0x0"
+house_data = "0x0"
+
+[dependencies]
+
+
